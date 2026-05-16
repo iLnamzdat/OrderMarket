@@ -1,0 +1,6 @@
+/bin/
+deploy/.env
+*.log
+coverage.out
+.DS_Store
+*.log
